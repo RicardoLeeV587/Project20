@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 320">
+<defs>
+ <g id="skewer">
+ <path d="M0 0H269" stroke="#683832" stroke-width="14"/><path d="M0 0H269" stroke="#ffda8a" stroke-width="5"/>
+ <circle r="34" cx="157" fill="#a8d573"/><circle r="34" cx="96" fill="#fff5d4"/><circle r="34" cx="34" fill="#ff90a2"/>
+ <path d="M8 4q31 23 53 0M70 4q31 23 53 0M132 4q31 23 53 0" fill="none" stroke="#ae5635" opacity=".24" stroke-width="11"/>
+ <path d="M15-11l8-7M76-11l8-7M137-11l8-7" stroke="#fffce0" stroke-width="9"/>
+ </g>
+ <pattern id="wave" width="50" height="32" patternUnits="userSpaceOnUse">
+ <rect width="50" height="32" fill="#3e9382"/>
+ <path d="M-25 32a25 25 0 0 1 50 0a25 25 0 0 1 50 0M0 48a25 25 0 0 1 50 0M0 16a25 25 0 0 1 50 0" fill="none" stroke="#9ed7ab" stroke-width="4"/>
+ </pattern>
+</defs>
+<g stroke="#683832" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+ <ellipse cx="267" cy="206" rx="117" ry="23" fill="#ac5941" opacity=".35" stroke="none"/>
+ <ellipse cx="267" cy="187" rx="105" ry="22" fill="#bd5941"/>
+ <ellipse cx="267" cy="180" rx="107" ry="22" fill="#ff9765"/>
+ <path d="M212 149L218 183Q261 196 310 181L314 147" fill="#e3dea9"/>
+ <path d="M187 78Q190 147 213 168Q255 183 314 167Q340 123 341 78Z" fill="#fff6d7"/>
+ <path d="M190 100Q256 122 338 100L325 144Q265 167 201 145Z" fill="url(#wave)" stroke="none"/>
+ <ellipse cx="264" cy="78" rx="77" ry="21" fill="#fff6d7"/>
+ <ellipse cx="264" cy="82" rx="64" ry="13" fill="#92b23c" stroke="#819236" stroke-width="3"/>
+ <path d="M228 82l21-4m57 6 2-1" stroke="#e7eb83"/>
+ <path d="M237 50C200 20 261 32 235 1M272 52Q306 39 275 15" stroke="#fff8de" stroke-width="10" fill="none"/>
+ <ellipse cx="175" cy="264" rx="161" ry="28" fill="#ac5941" opacity=".35" stroke="none"/>
+ <path d="M8 215Q55 303 285 257L332 215" fill="#df7754"/>
+ <ellipse cx="170" cy="214" rx="162" ry="38" fill="#ffe4ac"/>
+ <ellipse cx="170" cy="214" rx="134" ry="25" fill="#f29c64" stroke="#b25a41" stroke-width="4"/>
+ <path d="M44 226Q73 114 230 172Q168 239 44 226" fill="#70a845"/>
+ <use href="#skewer" transform="translate(48 209) rotate(-9)"/>
+ <use href="#skewer" transform="translate(66 170) rotate(8)"/>
+</g></svg>
