@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#7cdbdc"/><stop offset=".54" stop-color="#fff5c8"/><stop offset="1" stop-color="#ffe4b0"/>
+  </linearGradient>
+  <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#80c7c0"/><stop offset="1" stop-color="#bef0c2"/></linearGradient>
+  <linearGradient id="fuji" x2="0" y2="1"><stop stop-color="#79b0cf"/><stop offset="1" stop-color="#c6e7e2"/></linearGradient>
+  <pattern id="tiles" width="28" height="56" patternUnits="userSpaceOnUse" patternTransform="skewX(-24)">
+    <rect width="28" height="56" fill="#468e92"/><path d="M2 0V56M8 0V56" stroke="#75b8ac" stroke-width="5"/>
+    <path d="M0 0H28M0 28H28" stroke="#346c77" stroke-width="2"/>
+  </pattern>
+  <g id="house">
+    <path fill="#ffdb9e" d="M30 0H315V220H30z"/>
+    <path fill="#ce8858" d="M37 50H305V204H37z"/>
+    <path fill="#ffefb9" d="M50 60H288V195H50z"/>
+    <path stroke="#ce8858" stroke-width="6" d="M87 52V204M128 52V204M169 52V204M210 52V204M251 52V204M50 99H292M50 144H292"/>
+    <path fill="#954e43" opacity=".4" d="M30 12H315V78L30 48z"/>
+    <path fill="url(#tiles)" stroke="#397481" stroke-width="6" stroke-linejoin="round" d="M54-65Q130-54 272-65Q300-9 345-8Q318 21 161 21Q23 21 0-8Q31-15 54-65Z"/>
+    <path d="M45-70Q159-60 282-70M4-9Q69 11 340-9" fill="none" stroke="#387a80" stroke-width="11" stroke-linecap="round"/>
+    <path d="M4-14Q69 7 340-14" fill="none" stroke="#9dd6bd" stroke-width="5"/>
+  </g>
+  <g id="cloud" fill="#fffbe1">
+    <path d="M1 0Q-15-16 29-17C20-43 71-62 87-43C101-119 209-115 228-45Q279-63 289-23Q367-18 356 0Z"/>
+    <rect x="-48" y="9" width="125" height="9" rx="5"/><rect x="246" y="12" width="185" height="8" rx="5"/>
+  </g>
+  <g id="bush">
+    <path fill="#529f84" d="M0 90V42Q11 5 44 20Q63-12 94 6Q137-32 165 6Q238-21 236 33Q289 24 290 90Z"/>
+    <path fill="#9ecc76" d="M0 90V59Q11 17 44 34Q63-1 94 18Q137-23 165 16Q225-7 236 47Q278 36 290 90Z"/>
+    <path d="M54 44l8-10m3 14 8-8m73-10 4 9m46-10 8 5m-79-14-8 6" stroke="#e5ed93" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</defs>
+<rect width="1440" height="900" fill="url(#sky)"/>
+<use href="#cloud" transform="translate(64 345) scale(1.05)"/>
+<use href="#cloud" transform="translate(322 231) scale(.5)"/>
+<use href="#cloud" transform="translate(1238 318) scale(.69)"/>
+<use href="#cloud" transform="translate(894 257) scale(.55)"/>
+<path fill="url(#fuji)" d="M713 545Q1023 453 1114 322Q1155 316 1195 322Q1308 473 1510 499V601H790Z"/>
+<path fill="#fffdeb" d="M1045 392Q1090 355 1114 322Q1155 316 1195 322L1253 389L1205 365L1215 399L1175 360L1164 382L1147 355L1112 397L1123 363L1075 400L1094 369Z"/>
+<path fill="#fffeec" d="M1191 427q-14-7 15-10h71q37-5 31 5q-4 7-117 5M961 408h149q19 7-16 9H956q-11-6 5-9"/>
+<path fill="url(#hill)" d="M0 404Q92 410 191 459Q226 437 265 449Q355 369 496 467L940 529Q1056 433 1137 490Q1250 440 1326 462Q1380 413 1440 393V675H0Z"/>
+<g opacity=".8"><use href="#house" transform="translate(130 555) scale(.74)"/><use href="#house" transform="translate(985 567) scale(.75)"/></g>
+<use href="#bush" transform="translate(108 564)"/><use href="#bush" transform="translate(1030 564)"/>
+<use href="#house" transform="translate(-103 496) scale(1.12)"/>
+<use href="#house" transform="translate(1207 510) scale(1.14)"/>
+<use href="#bush" transform="translate(-40 624) scale(1.55)"/>
+<use href="#bush" transform="translate(1072 632) scale(1.55)"/>
+<path d="M0 703H1440V900H0Z" fill="#af7257"/>
+<path d="M0 697H1440" stroke="#753f38" stroke-width="28"/>
+<path d="M0 691H1440" stroke="#f9955b" stroke-width="15"/>
+</svg>
