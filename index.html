@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9eb">
+  <meta name="description" content="Project20 原创网页游戏大厅。来团子喵铺当一天店长，连起同色团子，完成今日订单。手机和电脑均可免费游玩。">
+  <title>Project20 · 游戏大厅</title>
+  <link rel="icon" href="./games/dango-cat/cat.svg">
+  <style>
+    :root{--ink:#402b27;--cream:#fffaec;--green:#146755;--red:#d54532}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(#86512312 1px,transparent 1.3px) 0 0/17px 17px,var(--cream);color:var(--ink);font:16px/1.6 ui-rounded,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+    header,main,footer{width:min(90%,1090px);margin:auto}
+    header,.brand,footer,.type,.play,.tag{display:flex;align-items:center}
+    header,footer{justify-content:space-between}
+    header{padding:clamp(24px,5.4vh,60px) 0 30px}
+    .brand{gap:12px;font-size:clamp(24px,3vw,32px);letter-spacing:-1.2px;font-weight:950}
+    .brand span{color:var(--green)}
+    .pad{width:1.64em;transform:rotate(-9deg)}
+    h1{font-size:16px;letter-spacing:.12em;margin:0;font-weight:800}
+    .game{position:relative;isolation:isolate;overflow:hidden;background:#fff4d5;border:3px solid var(--ink);border-radius:32px;box-shadow:0 7px var(--ink),0 16px 0 #7c513413}
+    .picture{z-index:-1;position:absolute;right:0;top:0;width:60%;height:100%;background:url(./games/dango-cat/town.svg) 85% center/auto 100%;overflow:hidden}
+    .picture:before{content:"";position:absolute;z-index:2;inset:0 auto 0 0;width:23%;background:#fff4d5;clip-path:ellipse(97% 73% at 0 50%)}
+    .picture:after{content:"";position:absolute;top:0;width:100%;height:15%;background:repeating-linear-gradient(90deg,#fa6953 0 9%,#ffefc6 9% 18%);mask:radial-gradient(50% 35% at 50% 65%,black 98%,transparent) 0 0/9% 100%,linear-gradient(black 65%,transparent 65%)}
+    .lamp,.cat,.tea,.wood{position:absolute}
+    .lamp{right:5%;top:4%;width:15%;transform:rotate(-7deg);transform-origin:50% 0}
+    .wood{bottom:0;width:100%;height:19%;border-top:5px solid #743f2d;background:repeating-linear-gradient(#ffcf87 0 6%,#f3ad65 6% 45%,#a75b37 45% 50%)}
+    .cat{left:21%;bottom:5%;width:63%;max-height:76%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 6px 0 #76372433)}
+    .tea{width:29%;right:1%;bottom:0}
+    .copy{width:53%;padding:clamp(54px,7vw,88px) 0 clamp(54px,7vw,88px) 6%;position:relative}
+    .type{gap:14px;color:var(--green);font-size:15px;letter-spacing:.12em;font-weight:800}
+    .type:before{content:"";width:27px;height:3px;background:currentColor}
+    h2{font-size:clamp(48px,6.8vw,82px);line-height:1.18;letter-spacing:.015em;margin:22px 0;font-weight:950;transform:rotate(-2deg);transform-origin:left;text-shadow:0 4px #f4ca93}
+    h2 span{color:var(--red)}
+    p{margin:0;font-size:clamp(16px,1.65vw,20px);line-height:1.85;color:#624538;font-weight:550}
+    .play{width:fit-content;gap:14px;margin-top:36px;padding:13px 34px;border-radius:60px;border:3px solid var(--ink);background:var(--red);box-shadow:0 5px var(--ink),inset 0 -5px #a53320;text-decoration:none;color:white;font-size:21px;font-weight:800;transition:transform .15s}
+    .play:before{content:"";border:9px solid transparent;border-left:14px solid currentColor;border-right:0}
+    .play:hover{background:#c63927;transform:translateY(-2px)}
+    .play:focus-visible{outline:4px solid var(--green);outline-offset:7px}
+    .play:active{transform:translateY(3px);box-shadow:0 2px var(--ink)}
+    footer{padding:36px 2px;color:#755e54;font-size:14px;font-weight:600}
+    .tag{gap:9px}
+    .tag:before{content:"";width:9px;height:9px;background:#2c997a;border-radius:50%}
+    @media(max-width:740px){
+      header,main,footer{width:min(92%,520px)}
+      header{padding:19px 2px}h1{font-size:14px}
+      .game{border-radius:24px}
+      .picture{position:relative;width:100%;height:clamp(200px,65vw,325px);background-position:70% center}
+      .picture:before{display:none}
+      .cat{left:18%;width:64%;bottom:4%;max-height:82%}
+      .lamp{width:13%}.tea{width:26%}
+      .copy{width:100%;padding:24px 6% 29px;text-align:center}
+      .type{justify-content:center;font-size:13px;gap:10px}
+      .type:after{content:"";width:27px;height:3px;background:currentColor}
+      h2{font-size:clamp(39px,12vw,59px);margin:12px 0 15px;transform-origin:center}
+      p{font-size:clamp(14px,3.9vw,17px)}
+      .play{margin:22px auto 0;width:100%;justify-content:center;font-size:18px;padding:11px}
+      footer{font-size:12px;padding:26px 2px}
+    }
+    @media(prefers-reduced-motion:reduce){.play{transition:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" class="pad" viewBox="0 0 64 48" fill="none" stroke="#402b27" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M16 7Q32 10 48 7Q56 6 59 25L61 36Q61 48 50 42L40 33H24L14 42Q3 48 3 36L5 25Q8 6 16 7Z" fill="#60cfaf"/>
+        <path d="M13 21H25M19 15V27"/><circle cx="42" cy="22" r="3.5" fill="#ffefb9" stroke-width="2.5"/><circle cx="50" cy="16" r="3.5" fill="#ff7454" stroke-width="2.5"/>
+      </svg>
+      <div>Project<span>20</span></div>
+    </div>
+    <h1>游戏大厅</h1>
+  </header>
+  <main>
+    <article class="game">
+      <div class="picture" aria-hidden="true">
+        <img class="lamp" src="./games/dango-cat/lamp.svg" alt="">
+        <div class="wood"></div>
+        <img class="cat" src="./games/dango-cat/cat.svg" alt="">
+        <img class="tea" src="./games/dango-cat/tea.svg" alt="">
+      </div>
+      <div class="copy">
+        <div class="type">休闲益智 · 每日挑战</div>
+        <h2>团子<span>喵铺</span></h2>
+        <p>拖动连起同色团子，帮猫店长接单。<br>只有 12 串，你能拿几颗星？</p>
+        <a class="play" href="./games/dango-cat/" aria-label="开始游戏，团子喵铺">开始游戏</a>
+      </div>
+    </article>
+  </main>
+  <footer><span class="tag">免费游玩 · 无需登录</span><span>手机和电脑均可玩</span></footer>
+</body>
+</html>
