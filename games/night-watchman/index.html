@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#071418">
+<meta name="description" content="今夜，怎么没有一个活人？拿起铜锣与桃木剑，在古镇守到天亮。Project20 原创单机动作生存游戏。">
+<title>百鬼夜行：最后的打更人 · Project20</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+ <canvas id="scene" aria-label="古镇夜巡战场"></canvas>
+ <section id="menu">
+  <div class="mist"></div><div id="ash"></div>
+  <div class="brand"><b>廿</b> PROJECT<span>20</span></div>
+  <div class="title">
+   <h1><img src="./title.webp" alt="百鬼夜行"></h1>
+   <div class="sub"><i></i>最后的打更人<i></i></div>
+   <button id="start" class="primary" disabled>提灯中</button>
+   <button id="book"><span data-icon="21"></span>夜巡图鉴</button>
+  </div>
+  <a id="hall" href="../../"><span data-icon="25"></span>游戏大厅</a>
+ </section>
+ <section id="hud" hidden>
+  <div id="status">
+   <div class="meter"><div id="hp"></div><b id="life"></b></div>
+   <div class="meter xp"><div id="exp"></div></div>
+   <div id="lvl"></div><div id="load"></div><div id="traits"></div><div id="buffs"></div>
+  </div>
+  <div class="time"><b id="period"></b><div id="clock"></div></div>
+  <div id="score"></div>
+  <button id="pause" aria-label="暂停" data-icon="24"></button>
+  <div id="boss" hidden><b></b><div class="meter"><div></div></div></div>
+  <div id="tell"></div><div id="help"></div>
+  <button id="dash" aria-label="缩地"><span data-icon="10"></span><span id="dashtime"></span><b>缩地</b></button>
+  <button id="ring" aria-label="鸣锣"><span id="gongtime"></span><b>鸣锣</b></button>
+ </section>
+ <section id="overlay" hidden><div id="sheet"></div></section>
+ <button id="volume" aria-label="声音设置"></button>
+ <div id="mixer" hidden><button id="mute"></button><input type="range" aria-label="音量" min="0" max="100" value="60"></div>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>

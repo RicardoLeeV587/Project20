@@ -58,6 +58,14 @@
       .play{margin:22px auto 0;width:100%;justify-content:center;font-size:18px;padding:11px}
       footer{font-size:12px;padding:26px 2px}
     }
+    .night{margin-top:38px;background:#06131b url(./games/night-watchman/cover.webp) center 58%/cover;color:#fff4df}
+    .night .copy{width:100%;background:linear-gradient(90deg,#030e17ed,transparent 73%)}
+    .night h2{font:900 clamp(42px,6.5vw,76px)/1.15 "Songti SC",serif;text-shadow:0 3px 4px #000}
+    .night p,.night .type{color:#ffe8ba}
+    @media(max-width:740px){
+      .night{background-position:80% center}
+      .night .copy{padding-top:58%;background:linear-gradient(transparent 20%,#06131bf5 66%)}
+    }
     @media(prefers-reduced-motion:reduce){.play{transition:none}}
   </style>
 </head>
@@ -85,6 +93,14 @@
         <h2>团子<span>喵铺</span></h2>
         <p>拖动连起同色团子，帮猫店长接单。<br>只有 12 串，你能拿几颗星？</p>
         <a class="play" href="./games/dango-cat/" aria-label="开始游戏，团子喵铺">开始游戏</a>
+      </div>
+    </article>
+    <article class="game night">
+      <div class="copy">
+        <div class="type">动作生存 · 随机构筑</div>
+        <h2>百鬼夜行</h2>
+        <p>你是古镇最后的打更人。<br>拿起铜锣与桃木剑，活到天亮。</p>
+        <a class="play" href="./games/night-watchman/" aria-label="开始游戏，百鬼夜行">开始游戏</a>
       </div>
     </article>
   </main>
