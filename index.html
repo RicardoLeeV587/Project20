@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fff9eb">
-  <meta name="description" content="Project20 原创网页游戏大厅。来团子喵铺当一天店长，连起同色团子，完成今日订单。手机和电脑均可免费游玩。">
+  <meta name="description" content="Project20 原创网页游戏大厅。团子喵铺、百鬼夜行、圣诞老人今天也在送外卖、死神的赌桌，手机和电脑均可免费游玩。">
   <title>Project20 · 游戏大厅</title>
   <link rel="icon" href="./games/dango-cat/cat.svg">
   <style>
@@ -71,6 +71,15 @@
     .delivery h2{font:950 clamp(36px,5vw,65px)/1.15 system-ui,sans-serif;color:#fff0c2}
     .delivery .copy{background:linear-gradient(90deg,#051836ec,transparent 72%)}
     @media(max-width:740px){.delivery .copy{background:linear-gradient(transparent 20%,#061331fa 63%)}}
+    .wager{background:#080e0c url(./games/deaths-last-wager/art/dealer.webp) right top/auto 132% no-repeat}
+    .wager .copy{background:linear-gradient(90deg,#080e0c 12%,#080e0cde 33%,transparent 59%)}
+    .wager h2{color:#ffe4a7}
+    .wager .play{background:#881e2a;box-shadow:0 5px var(--ink),inset 0 -5px #59101e;border-color:#e4b96c}
+    @media(min-width:741px) and (max-width:1030px){.wager{background-position:calc(100% + 10vw) top}}
+    @media(max-width:740px){
+      .wager{background-position:center top;background-size:145% auto}
+      .wager .copy{background:linear-gradient(transparent 26%,#080e0cf7 58%)}
+    }
   </style>
 </head>
 <body>
@@ -113,6 +122,14 @@
         <h2>圣诞老人<br>今天也在送外卖</h2>
         <p>驾着雪橇飞过小镇，穿过花环投礼物。<br>四条线路，每趟 12 单，能拿多少好评？</p>
         <a class="play" href="./games/santa-delivery/" aria-label="开始游戏，圣诞老人今天也在送外卖">开始游戏</a>
+      </div>
+    </article>
+    <article class="game night wager">
+      <div class="copy">
+        <div class="type">回合策略 · 骰子构筑</div>
+        <h2>死神的赌桌</h2>
+        <p>留骰、重投，用秘牌改写点数。<br>连赢七场，从死神手里赢回你的命。</p>
+        <a class="play" href="./games/deaths-last-wager/" aria-label="开始游戏，死神的赌桌">开始游戏</a>
       </div>
     </article>
   </main>
