@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#091b40">
+<title>圣诞老人今天也在送外卖 · Santa’s Delivery Rush</title>
+<link rel="icon" href="data:,">
+<link rel="preload" as="image" href="./cover.webp">
+<link rel="modulepreload" href="./route.mjs">
+<link rel="modulepreload" href="./scene.mjs">
+<link rel="modulepreload" href="./music.mjs">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-mode="menu">
+<canvas id="stage" aria-label="按住循环蓄力，松手投掷，轻点自然释放"></canvas>
+<main id="menu">
+ <div class="cover"></div><div class="snow"></div>
+ <div class="intro">
+  <h1><img src="./title.webp" alt="圣诞老人今天也在送外卖"></h1>
+  <div class="english">Santa’s Delivery Rush</div>
+  <div class="actions">
+   <button class="go" id="start" disabled>装车中…</button>
+   <div class="tip">按住蓄力 · 松手投掷</div>
+   <button class="record" id="direct" disabled>直达姜饼镇　›</button>
+  </div>
+ </div>
+</main>
+<section id="map">
+ <button class="glass" id="back">‹　封面</button>
+ <div class="atlas">
+  <div class="post">NORTH POLE AIR MAIL</div>
+  <h2>圣诞配送路线</h2>
+  <div class="switch"><button id="normal">随机配送</button><button id="daily">每日挑战</button></div>
+  <div id="routes"></div>
+  <div id="date"></div>
+ </div>
+</section>
+<a class="back glass" href="../../"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>游戏大厅</a>
+<header>
+ <div class="score glass"><span id="score">0</span><small id="count">第 1 / 12 单</small></div>
+ <div class="region"><strong id="place"></strong><span id="wind"></span></div>
+<div id="fever"></div></header>
+<nav>
+ <button id="expand" class="glass icon" aria-label="横屏全屏" title="横屏全屏"><svg viewBox="0 0 24 24"><path id="corners" d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg><span>横屏</span></button>
+ <button id="sound" class="glass icon" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z" fill="currentColor"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+ <button id="pause" class="glass icon" aria-label="暂停"><svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></svg></button>
+</nav>
+<div id="hint"></div>
+<div id="modal">
+ <section class="paper" id="break">
+  <div class="tag">NORTH POLE EXPRESS</div>
+  <h2>驯鹿休息中</h2>
+  <p>按住或空格蓄力，松手投掷<br>下滑、右键或 C 键取消蓄力<br>金色收入翻倍　穿环签收 +180<br>云层会挡住后半段预测带<br>连续 3 次完美，开启奇迹时刻！</p>
+  <button class="go" id="resume">继续配送</button>
+  <button class="secondary" id="reset">重新开始</button>
+  <button class="plain home">返回路线图</button>
+ </section>
+ <section class="paper" id="report">
+  <div class="tag"><span id="trip"></span></div>
+  <h2>北极骑手绩效单</h2><div class="brand">圣诞老人今天也在送外卖</div>
+  <div id="rank"></div>
+  <div class="numbers"><span>本趟收入</span><strong id="total"></strong><span id="peak"></span></div>
+  <div class="grid"></div>
+  <p id="review"></p>
+  <div class="row"><button class="plain home">路线图</button><button class="go" id="retry">再送一次</button><button class="plain" id="next">下一关 ›</button></div>
+ </section>
+</div>
+<script type="module" src="./app.mjs"></script>
+</body></html>

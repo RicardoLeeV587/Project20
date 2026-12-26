@@ -67,6 +67,10 @@
       .night .copy{padding-top:58%;background:linear-gradient(transparent 20%,#06131bf5 66%)}
     }
     @media(prefers-reduced-motion:reduce){.play{transition:none}}
+    .delivery{background-image:url(./games/santa-delivery/cover.webp)}
+    .delivery h2{font:950 clamp(36px,5vw,65px)/1.15 system-ui,sans-serif;color:#fff0c2}
+    .delivery .copy{background:linear-gradient(90deg,#051836ec,transparent 72%)}
+    @media(max-width:740px){.delivery .copy{background:linear-gradient(transparent 20%,#061331fa 63%)}}
   </style>
 </head>
 <body>
@@ -101,6 +105,14 @@
         <h2>百鬼夜行</h2>
         <p>你是古镇最后的打更人。<br>拿起铜锣与桃木剑，活到天亮。</p>
         <a class="play" href="./games/night-watchman/" aria-label="开始游戏，百鬼夜行">开始游戏</a>
+      </div>
+    </article>
+    <article class="game night delivery">
+      <div class="copy">
+        <div class="type">圣诞特辑 · 物理投递</div>
+        <h2>圣诞老人<br>今天也在送外卖</h2>
+        <p>驾着雪橇飞过小镇，穿过花环投礼物。<br>四条线路，每趟 12 单，能拿多少好评？</p>
+        <a class="play" href="./games/santa-delivery/" aria-label="开始游戏，圣诞老人今天也在送外卖">开始游戏</a>
       </div>
     </article>
   </main>
